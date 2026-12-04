@@ -1,4 +1,5 @@
 > **Development Note:** This wrapper was built with AI assistance ("vibecoding") as an experimental hobby project. If you are against AI-assisted projects or are looking for a polished, hand-written release, please skip downloading this for now.
+
 Annelids-Vita
 
 An experimental PS Vita port loader for Annelids: Online Battle (cz.gdmt.AnnelidsDemo).
@@ -37,7 +38,8 @@ mkdir build && cd build
 cmake ..
 make
 
-Credits
-• Rinnegatamante for vitaGL, so_util, and FalsoJNI
-• TheFlow for kubridge and fd_fix
-• GDMT for creating Annelids: Online Battle
+## Credits
+
+* **Michal Šrajer (GDMT)** — Original creator and developer of *Annelids: Online Battle*
+* **Rinnegatamante** — Creator of `vitaGL`, `so_util`, and `FalsoJNI`
+* **TheFlow** — Creator of `kubridge` and `fd_fix`
